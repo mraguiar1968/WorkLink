@@ -1,0 +1,8 @@
+{
+  "name": "WorkLink",
+  "description": "Uma plataforma de recrutamento inteligente que utiliza IA para criar conexões reais entre talentos e as melhores oportunidades de carreira.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ]
+}
